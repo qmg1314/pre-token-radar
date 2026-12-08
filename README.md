@@ -1,5 +1,9 @@
 # Pre-Token Radar
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/qmg1314/pre-token-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/qmg1314/pre-token-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
 A token launch radar built from a sealed DefiLlama snapshot. It ranks
 protocols that record no token by an implied launch value derived from the
 snapshot itself, and gives every ranked protocol a concrete farming plan
@@ -33,3 +37,7 @@ node main.ts --input /path/to/snapshot.json --output out
 ```
 
 Then open `out/dashboard/index.html`. The dashboard renders offline.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>
