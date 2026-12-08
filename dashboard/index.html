@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pre-Token Radar — protocols that record no token yet</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="mark" aria-hidden="true"><span></span></div>
+    <div>
+      <h1>Pre-Token Radar</h1>
+      <p>Protocols that record no token yet, ranked by implied launch value</p>
+    </div>
+  </div>
+  <div class="snapshot-note" id="snapshotNote"></div>
+</header>
+
+<section class="kpis" id="kpis" aria-label="Board summary"></section>
+
+<section class="model-strip" aria-label="Value model">
+  <strong>How value is derived</strong>
+  <span class="formula">implied = TVL × category multiple × maturity × momentum × breadth</span>
+  <span id="modelNote"></span>
+</section>
+
+<nav class="segments" id="segments" aria-label="Board segment">
+  <button data-segment="all" class="active">All pre-token</button>
+  <button data-segment="watchlist">Watchlist ≥ $50m</button>
+  <button data-segment="early">Early &lt; $50m</button>
+  <button data-segment="trading">Already trading · benchmarks</button>
+</nav>
+
+<section class="controls" aria-label="Filters">
+  <label class="search">Search
+    <input id="search" type="search" placeholder="Protocol, category or chain">
+  </label>
+  <label>Category
+    <select id="categoryFilter"><option value="">All categories</option></select>
+  </label>
+  <label>Chain
+    <select id="chainFilter"><option value="">All chains</option></select>
+  </label>
+  <label>Minimum TVL
+    <select id="tvlFilter">
+      <option value="0">Any TVL</option>
+      <option value="10000000">$10m+</option>
+      <option value="25000000">$25m+</option>
+      <option value="50000000">$50m+</option>
+      <option value="100000000">$100m+</option>
+    </select>
+  </label>
+  <button id="resetFilters" class="ghost">Reset</button>
+  <span class="result-count" id="resultCount"></span>
+</section>
+
+<main id="boardView">
+  <div class="table-wrap">
+    <table id="boardTable">
+      <thead id="boardHead"></thead>
+      <tbody id="boardBody"></tbody>
+    </table>
+  </div>
+  <p class="footnote" id="boardFootnote"></p>
+</main>
+
+<main id="detailView" hidden></main>
+
+<footer>
+  <p>“Records no token” describes the snapshot record, not proof that no token exists anywhere.
+  Implied value is this radar’s own estimate if a launch happened with the record unchanged;
+  it does not predict whether or when a token is issued. Farming plans are research checklists, not financial advice.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
